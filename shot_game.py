@@ -15,7 +15,7 @@ bullet = 3
 enemi_hunt = random.randint(10,20)
 
 # 最大同時出現数（ここを変更して同時出現数を増減できます）
-MAX_ENEMIES = 100
+MAX_ENEMIES = 4
 
 # rd_y の範囲を画面高さに合わせる
 def rd_y():
