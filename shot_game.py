@@ -110,7 +110,7 @@ def draw():
     
     draw_character(player["x"],player["y"],1,4,31,11) 
     if bullet == 3:
-        draw_character(40,0,24,28,17,9) #弾
+        draw_character(40,0,24,28,17,9) #弾(ショットガン)
     elif bullet == 2:
         draw_character(40,0,42,28,17,9)
     elif bullet == 1:
